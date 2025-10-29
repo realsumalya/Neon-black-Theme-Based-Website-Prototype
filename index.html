@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Digital Ghosts</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    /* ====== GLOBAL ====== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #050a0f url('bigcity.png') no-repeat center center/cover;
+      font-family: 'Rajdhani', sans-serif;
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    header {
+      width: 100%;
+      padding: 20px 80px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(0, 0, 0, 0.4);
+      border-bottom: 1px solid rgba(0, 255, 255, 0.2);
+    }
+
+    header nav a {
+      margin: 0 20px;
+      font-weight: 600;
+      color: #00ffff;
+      transition: 0.3s;
+    }
+
+    header nav a:hover {
+      color: #ff0055;
+    }
+
+    /* ====== HERO SECTION ====== */
+    .hero {
+      text-align: center;
+      padding: 120px 20px;
+      background: rgba(0, 0, 0, 0.6);
+    }
+
+    .hero h1 {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 64px;
+      letter-spacing: 2px;
+      color: #fff;
+      text-transform: uppercase;
+      text-shadow: 0 0 10px #00ffff;
+      animation: glitch 2s infinite;
+    }
+
+    @keyframes glitch {
+      0% { text-shadow: 2px 0 red, -2px 0 blue; }
+      25% { text-shadow: -2px -2px red, 2px 2px blue; }
+      50% { text-shadow: 2px -2px red, -2px 2px blue; }
+      75% { text-shadow: -2px 2px red, 2px -2px blue; }
+      100% { text-shadow: 2px 0 red, -2px 0 blue; }
+    }
+
+    .hero img {
+      width: 50%;
+      max-width: 900px;
+      margin: 30px auto;
+      border-radius: 10px;
+      border: 2px solid rgba(0,255,255,0.3);
+      box-shadow: 0 0 20px rgba(0,255,255,0.4);
+    }
+
+    .hero p {
+      color: #ccc;
+      font-size: 18px;
+      max-width: 800px;
+      margin: 20px auto;
+      line-height: 1.6;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 30px;
+      background: #00ffff;
+      color: #000;
+      font-weight: bold;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #ff0055;
+      color: #fff;
+      box-shadow: 0 0 10px #ff0055;
+    }
+
+    /* ====== SERVICES ====== */
+    .services {
+      background: rgba(0, 0, 0, 0.6);
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .services h2 {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 40px;
+      margin-bottom: 50px;
+      color: #00ffff;
+      text-transform: uppercase;
+    }
+
+    .service-box {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 40px;
+    }
+
+    .card {
+      width: 300px;
+      background: rgba(10, 20, 30, 0.7);
+      border: 2px solid rgba(0,255,255,0.2);
+      padding: 30px;
+      border-radius: 12px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      border-color: #ff0055;
+      box-shadow: 0 0 20px #ff0055;
+    }
+
+    .card h3 {
+      font-size: 22px;
+      color: #00ffff;
+      margin-bottom: 15px;
+    }
+
+    .card p {
+      color: #bbb;
+      font-size: 16px;
+      line-height: 1.4;
+      margin-bottom: 20px;
+    }
+
+    .card a {
+      color: #ff0055;
+      font-weight: 600;
+    }
+
+    /* ====== CONTACT ====== */
+    .contact {
+      background: rgba(0,0,0,0.8);
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .contact h2 {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 36px;
+      color: #00ffff;
+      margin-bottom: 30px;
+    }
+
+    form {
+      max-width: 500px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    input, textarea {
+      padding: 12px;
+      border: none;
+      border-radius: 6px;
+      background: rgba(255,255,255,0.1);
+      color: #fff;
+      font-size: 16px;
+    }
+
+    input::placeholder, textarea::placeholder {
+      color: #aaa;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: rgba(0,0,0,0.9);
+      color: #555;
+      font-size: 14px;
+    }
+
+    footer span {
+      color: #00ffff;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h2 style="color:#00ffff; font-family:'Orbitron',sans-serif;">DG PORTFOLIO</h2>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Portfolio</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>WELCOME TO<br>DEADSEC</h1>
+    <img src="hero-placeholder.png" alt="Hackers Group">
+    <p>We are digital ghosts. We dive into networks, craft experiences, and reshape digital frontiers with precision and creativity. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+    <a href="#" class="btn">VIEW MORE</a>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services">
+    <h2>Our Services</h2>
+    <div class="service-box">
+      <div class="card">
+        <h3>Web Development</h3>
+        <p>Building secure, responsive, and dynamic experiences ready for the next generation of web technologies.</p>
+        <a href="#">Learn More</a>
+      </div>
+
+      <div class="card">
+        <h3>UI / UX Design</h3>
+        <p>Crafting intuitive, user-centered designs that balance innovation with usability for all environments.</p>
+        <a href="#">Learn More</a>
+      </div>
+
+      <div class="card">
+        <h3>Graphic Design</h3>
+        <p>Creating unique visual identities, concepts, and dynamic graphics for brands and creative agencies.</p>
+        <a href="#">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact">
+    <h2>Ready to Start Your Project?</h2>
+    <form>
+      <input type="text" placeholder="Name" required>
+      <input type="email" placeholder="Email" required>
+      <textarea placeholder="Message" rows="4"></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2025 <span>WatchDogs | Digital Ghosts</span>. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
